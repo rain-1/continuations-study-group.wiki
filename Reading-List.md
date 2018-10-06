@@ -22,3 +22,7 @@ This is a scheme paper. It shows how to implement prompt and control using call/
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
 * [Gordon Plotkin](http://homepages.inf.ed.ac.uk/gdp/publications/)
+
+# Overviews
+
+Good overview of some of the early papers: https://pdfs.semanticscholar.org/ce2b/170225dbcd0e453817a8efa9c5bfddc6edc2.pdf
