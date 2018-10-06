@@ -36,6 +36,10 @@ This shows how to turn direct style code in scheme into monadic code using delim
 
 The Subcontinuations paper is aimed at making control operators work together with concurrency. They do this with a `spawn` operator that is somewhat similar to `(\p. #_i (p F_i))` with the idea that we have an indefinite supply of matched `#` and `F` operators. Basically it's a type of multiprompt continuations.
 
+***
+
+This is the first work to introduce multiple prompt delimited continuations and give it a rigorous treatment. They reference the [Theory and Practice of First-Class Prompts] paper, saying that it provided a single untyped prompt and that they introduced the idea of having multiple typed prompts (in order to make everything work in a well typed fashion). This is done with the `new_prompt` operator. Rather than control/prompt or shift/reset, they use set/cupto (control up to) operators. It is discussed that previous multiprompt work used integers instead of an abstract type: this has the disadvantage that of being able to write bad programs (making use of prompts you shouldn't be able to).
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
