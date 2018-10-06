@@ -22,10 +22,19 @@ This is a scheme paper. It shows how to implement prompt and control using call/
 
 The next paper goes a bit further with similar stuff.
 
+***
+
+[(1994) Representing Monads - Andrzej Filinski](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1994)%20Representing%20Monads%20-%20Andrzej%20Filinski.pdf)
+
+This shows how to turn direct style code in scheme into monadic code using delimited continuations.
+
+[1994-representing-monads.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1994-representing-monads.rkt)
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
 * [Gordon Plotkin](http://homepages.inf.ed.ac.uk/gdp/publications/)
+* [Andrzej Filinski](http://hjemmesider.diku.dk/~andrzej/papers/)
 
 # Overviews
 
