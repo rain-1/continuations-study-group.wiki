@@ -48,9 +48,17 @@ This is the first work to introduce multiple prompt delimited continuations and 
 
 This paper has some very helpful equations regarding shift/reset. It also breaks down shift into 2 parts: aborting and delimiting. The equations will help people understand these operators as well as be useful for making test cases. It uses a CPS transform to prove the equations they came up with are sound and complete.
 
+Axioms
+
 * S-elim: `S(\k.k M) = M`
 * reset-S: `<F[S M]> = <M(\x.<F[x]>)>`
 * S-reset: `S(\k.<M>) = S(\k.M)`
+
+Derived equations:
+
+* S-nat: `F[S M] = S(\k.M(\x.<k F[x]>))`
+* S_eta: `S(\k.M k) = S M`
+* S-tail: `(\x.S(\k.N))M = S(\k.(\x.N)M)`
 
 # Authors
 
