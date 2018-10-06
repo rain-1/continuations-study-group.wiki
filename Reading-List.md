@@ -66,6 +66,8 @@ Derived equations:
 * [Gordon Plotkin](http://homepages.inf.ed.ac.uk/gdp/publications/)
 * [Andrzej Filinski](http://hjemmesider.diku.dk/~andrzej/papers/)
 * [Olivier Danvy](https://dblp.uni-trier.de/pers/hd/d/Danvy:Olivier)
+* [Marek Materzok](http://www.tilk.eu/shift0/)
+* [Kenichi Asai](http://www.is.ocha.ac.jp/~asai/papers/)
 
 # Overviews
 
