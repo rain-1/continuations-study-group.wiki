@@ -30,6 +30,12 @@ This shows how to turn direct style code in scheme into monadic code using delim
 
 [1994-representing-monads.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1994-representing-monads.rkt)
 
+***
+
+[(1994) Subcontinuations - Robert Hieb, R Keny Dybvig, Claude Anderson III](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1994)%20Subcontinuations%20-%20Robert%20Hieb%2C%20R%20Keny%20Dybvig%2C%20Claude%20Anderson%20III.pdf)
+
+The Subcontinuations paper is aimed at making control operators work together with concurrency. They do this with a `spawn` operator that is somewhat similar to `(\p. #_i (p F_i))` with the idea that we have an indefinite supply of matched `#` and `F` operators. Basically it's a type of multiprompt continuations.
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
