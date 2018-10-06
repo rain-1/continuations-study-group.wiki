@@ -38,6 +38,8 @@ The Subcontinuations paper is aimed at making control operators work together wi
 
 ***
 
+[(1995) A generalization of exceptions and control in ML-like languages - Carl A. Gunter,Didier Rémy, Jon G. Riecke](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1995)%20A%20generalization%20of%20exceptions%20and%20control%20in%20ML-like%20languages%20-%20Carl%20A.%20Gunter%2CDidier%20R%C3%A9my%2C%20Jon%20G.%20Riecke.pdf)
+
 This is the first work to introduce multiple prompt delimited continuations and give it a rigorous treatment. They reference the [Theory and Practice of First-Class Prompts] paper, saying that it provided a single untyped prompt and that they introduced the idea of having multiple typed prompts (in order to make everything work in a well typed fashion). This is done with the `new_prompt` operator. Rather than control/prompt or shift/reset, they use set/cupto (control up to) operators. It is discussed that previous multiprompt work used integers instead of an abstract type: this has the disadvantage that of being able to write bad programs (making use of prompts you shouldn't be able to).
 
 # Authors
