@@ -7,3 +7,4 @@ This is the original paper that introduces the "composable" continuation as in i
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
+* [Gordon Plotkin](http://homepages.inf.ed.ac.uk/gdp/publications/)
