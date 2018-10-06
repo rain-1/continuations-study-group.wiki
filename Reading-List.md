@@ -42,6 +42,16 @@ The Subcontinuations paper is aimed at making control operators work together wi
 
 This is the first work to introduce multiple prompt delimited continuations and give it a rigorous treatment. They reference the [Theory and Practice of First-Class Prompts] paper, saying that it provided a single untyped prompt and that they introduced the idea of having multiple typed prompts (in order to make everything work in a well typed fashion). This is done with the `new_prompt` operator. Rather than control/prompt or shift/reset, they use set/cupto (control up to) operators. It is discussed that previous multiprompt work used integers instead of an abstract type: this has the disadvantage that of being able to write bad programs (making use of prompts you shouldn't be able to).
 
+***
+
+[(2003) A sound and complete Axiomatization of Delimited Continuations - Yukiyoshi Kameyama, Masahito Hasegawa](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2003)%20A%20sound%20and%20complete%20Axiomatization%20of%20Delimited%20Continuations%20-%20Yukiyoshi%20Kameyama%2C%20Masahito%20Hasegawa.pdf)
+
+This paper has some very helpful equations regarding shift/reset. It also breaks down shift into 2 parts: aborting and delimiting. The equations will help people understand these operators as well as be useful for making test cases. It uses a CPS transform to prove the equations they came up with are sound and complete.
+
+* S-elim: `S(\k.k M) = M`
+* reset-S: `<F[S M]> = <M(\x.<F[x]>)>`
+* S-reset: `S(\k.<M>) = S(\k.M)`
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
