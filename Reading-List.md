@@ -41,6 +41,7 @@ The Subcontinuations paper is aimed at making control operators work together wi
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
 * [Gordon Plotkin](http://homepages.inf.ed.ac.uk/gdp/publications/)
 * [Andrzej Filinski](http://hjemmesider.diku.dk/~andrzej/papers/)
+* [Olivier Danvy](https://dblp.uni-trier.de/pers/hd/d/Danvy:Olivier)
 
 # Overviews
 
