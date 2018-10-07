@@ -90,6 +90,12 @@ Derived equations:
 * S_eta: `S(\k.M k) = S M`
 * S-tail: `(\x.S(\k.N))M = S(\k.(\x.N)M)`
 
+***
+
+[(2005) A Monadic Framework for Delimited Continuations - Kent Dybvig, Simon Peyton Jones, Amr Sabry](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2005)%20A%20Monadic%20Framework%20for%20Delimited%20Continuations%20-%20Kent%20Dybvig%2C%20Simon%20Peyton%20Jones%2C%20Amr%20Sabry.pdf)
+
+I think this is the second paper that addresses multiple first class prompts [(1995) A generalization of exceptions and control in ML-like languages] was the first. They create a monad with `newPrompt`, `pushPrompt`, `withSubCont`, `pushSubCont` operators. These operators can implement callcc, shift/reset (as well as shift-at/reset-at), control/prompt, abort and so on. The provide semantics using an abstract machine, CPS and monadically.
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
