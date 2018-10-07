@@ -71,6 +71,7 @@ Unlike [Continuation-Based Partial Evaluation] this paper use any control operat
 ***
 
 [(2003) A sound and complete Axiomatization of Delimited Continuations - Yukiyoshi Kameyama, Masahito Hasegawa](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2003)%20A%20sound%20and%20complete%20Axiomatization%20of%20Delimited%20Continuations%20-%20Yukiyoshi%20Kameyama%2C%20Masahito%20Hasegawa.pdf)
+
 [(2004) Axioms for Delimited Continuations in the CPS Hierarchy - Yukiyoshi Kameyama](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2004)%20Axioms%20for%20Delimited%20Continuations%20in%20the%20CPS%20Hierarchy%20-%20Yukiyoshi%20Kameyama.pdf)
 
 This paper has some very helpful equations regarding shift/reset. It also breaks down shift into 2 parts: aborting and delimiting. The equations will help people understand these operators as well as be useful for making test cases. It uses a CPS transform to prove the equations they came up with are sound and complete.
