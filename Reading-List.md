@@ -76,7 +76,7 @@ Unlike [Continuation-Based Partial Evaluation] this paper use any control operat
 
 This paper has some very helpful equations regarding shift/reset. It also breaks down shift into 2 parts: aborting and delimiting. The equations will help people understand these operators as well as be useful for making test cases. It uses a CPS transform to prove the equations they came up with are sound and complete.
 
-The sequel develops the idea further by applying it to a an indexed hierarchy of control operators. At the end he asks whether or not such a hierarchy has any application.
+The sequel develops the idea further by applying it to a an indexed hierarchy of control operators. This paper covers the CPS hierarchy, an integer indexed sequence of shift_i/reset_i operators. They motivate the need for this by showing how nondeterminism and stream generators don't compose if they use the same shift/reset. The i'th operator is described in terms of the i'th iterated CPS transformation. At the end he asks whether or not such a hierarchy has any application.
 
 Axioms
 
