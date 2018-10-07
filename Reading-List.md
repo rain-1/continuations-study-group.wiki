@@ -14,6 +14,14 @@ This paper introduces the # (prompt) operator, giving the first treatment of del
 
 ***
 
+[(1990) Abstracting Control - Olivier Danvy, Andrzej Filinski](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1990)%20Abstracting%20Control%20-%20Olivier%20Danvy%2C%20Andrzej%20Filinski.pdf)
+
+This paper shows how to use shift/reset to implement a CPS transformer in direct style for lambda calculus plus shift/reset!
+
+* [1990-abstracting-control.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1990-abstracting-control.rkt)
+
+***
+
 [(1990) Control Delimiters and Their Hierarchies - Dorai Sitaram, Matthias Felleisen](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1990)%20Control%20Delimiters%20and%20Their%20Hierarchies%20-%20Dorai%20Sitaram%2C%20Matthias%20Felleisen.pdf)
 
 [(1993) Handling Control - Dorai Sitaram](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1993)%20Handling%20Control%20-%20Dorai%20Sitaram.pdf)
@@ -28,7 +36,7 @@ The next paper goes a bit further with similar stuff.
 
 This shows how to turn direct style code in scheme into monadic code using delimited continuations.
 
-[1994-representing-monads.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1994-representing-monads.rkt)
+* [1994-representing-monads.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1994-representing-monads.rkt)
 
 ***
 
