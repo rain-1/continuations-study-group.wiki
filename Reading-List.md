@@ -104,6 +104,12 @@ This is a great application of multiprompt delimited continuations. It shows how
 
 * [2006-delimited-dynamic-binding.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/2006-delimited-dynamic-binding.rkt)
 
+***
+
+[(2007) Adding delimited and composable control to a production programming environment - Matthew Flatt, Gang Yu, Robert Bruce Findler, Matthias Felleisen](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2007)%20Adding%20delimited%20and%20composable%20control%20to%20a%20production%20programming%20environment%20-%20Matthew%20Flatt%2C%20Gang%20Yu%2C%20Robert%20Bruce%20Findler%2C%20Matthias%20Felleisen.pdf)
+
+This is a report on integrating control operators into PLT scheme/racket in so that they interact correctly with the rest of the language: exceptions, dynamic-wind, dynamic binding. It is pointed out that continuations can implement exceptions but not if the language already has call/cc, because of interference. To solve this problem they build a system of prompts and implement exception handling with it. Hieb's control-filters idea from [Subcontinuations] is referenced for dynamic-wind.
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
