@@ -44,6 +44,14 @@ This is the first work to introduce multiple prompt delimited continuations and 
 
 ***
 
+[(1995) Continuation-Based Partial Evaluation - Julia Lawall, Olivier Danvy](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1995)%20Continuation-Based%20Partial%20Evaluation%20-%20Julia%20Lawall%2C%20Olivier%20Danvy.pdf)
+
+This paper shows a practical application of delimited continuations. It's about partial evaluation for lambda calculus with let. The specific problem they address is how to do a "binding time improvement" that enables a dynamic let whose innards are static to be specialized away. An example to make this clear: `1 + (let x = d in 3)` is difficult to specialize down to `4` but `let x = d in (1 + 3)` is much easier. Making a partial evaluator capable of doing this has been solved before by Bondorf, by writing the partial evaluator in CPS. The contribution of this paper is to show how to do without CPS, using shift/reset instead. This allows a much more direct implementation that's easier to understand. At the end they discuss some other binding-time improvements that may be possible, like applications and conditionals.
+
+
+
+***
+
 [(2003) A sound and complete Axiomatization of Delimited Continuations - Yukiyoshi Kameyama, Masahito Hasegawa](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2003)%20A%20sound%20and%20complete%20Axiomatization%20of%20Delimited%20Continuations%20-%20Yukiyoshi%20Kameyama%2C%20Masahito%20Hasegawa.pdf)
 
 This paper has some very helpful equations regarding shift/reset. It also breaks down shift into 2 parts: aborting and delimiting. The equations will help people understand these operators as well as be useful for making test cases. It uses a CPS transform to prove the equations they came up with are sound and complete.
