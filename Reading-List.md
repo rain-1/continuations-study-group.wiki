@@ -64,6 +64,12 @@ This is a clever hack. I'd be interested in other approaches to mobile code that
 
 ***
 
+[(2002) Online Partial Evaluation for Shift and Reset - Kenichi Asai](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2002)%20Online%20Partial%20Evaluation%20for%20Shift%20and%20Reset%20-%20Kenichi%20Asai.pdf)
+
+Unlike [Continuation-Based Partial Evaluation] this paper use any control operators in its implementation. But it does implement a partial evaluator for a lambda calculus with shift/reset. The paper includes SML source.
+
+***
+
 [(2003) A sound and complete Axiomatization of Delimited Continuations - Yukiyoshi Kameyama, Masahito Hasegawa](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2003)%20A%20sound%20and%20complete%20Axiomatization%20of%20Delimited%20Continuations%20-%20Yukiyoshi%20Kameyama%2C%20Masahito%20Hasegawa.pdf)
 
 This paper has some very helpful equations regarding shift/reset. It also breaks down shift into 2 parts: aborting and delimiting. The equations will help people understand these operators as well as be useful for making test cases. It uses a CPS transform to prove the equations they came up with are sound and complete.
