@@ -110,6 +110,12 @@ This is a great application of multiprompt delimited continuations. It shows how
 
 This is a report on integrating control operators into PLT scheme/racket in so that they interact correctly with the rest of the language: exceptions, dynamic-wind, dynamic binding. It is pointed out that continuations can implement exceptions but not if the language already has call/cc, because of interference. To solve this problem they build a system of prompts and implement exception handling with it. Hieb's control-filters idea from [Subcontinuations] is referenced for dynamic-wind.
 
+***
+
+[(2007) A static simulation of dynamic delimited control - Chung-chieh Shan](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2007)%20A%20static%20simulation%20of%20dynamic%20delimited%20control%20-%20Chung-chieh%20Shan.pdf)
+
+This is a useful paper for showing the relationship between the different pairs of control operators. It includes scheme macros to define them in terms of the others.
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
