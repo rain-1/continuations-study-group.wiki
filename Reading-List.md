@@ -96,6 +96,14 @@ Derived equations:
 
 I think this is the second paper that addresses multiple first class prompts [(1995) A generalization of exceptions and control in ML-like languages] was the first. They create a monad with `newPrompt`, `pushPrompt`, `withSubCont`, `pushSubCont` operators. These operators can implement callcc, shift/reset (as well as shift-at/reset-at), control/prompt, abort and so on. The provide semantics using an abstract machine, CPS and monadically.
 
+***
+
+[(2006) Delimited Dynamic Binding - Oleg Kiselyov, Chung-chieh Shan, Amr Sabry](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2006)%20Delimited%20Dynamic%20Binding%20-%20Oleg%20Kiselyov%2C%20Chung-chieh%20Shan%2C%20Amr%20Sabry.pdf)
+
+This is a great application of multiprompt delimited continuations. It shows how to implement dynamic variables, similar to rackets parametrize. Because prompts were used it interacts smoothly with other control operator based constructs.
+
+* [2006-delimited-dynamic-binding.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/2006-delimited-dynamic-binding.rkt)
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
