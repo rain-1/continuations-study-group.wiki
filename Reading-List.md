@@ -116,6 +116,14 @@ This is a report on integrating control operators into PLT scheme/racket in so t
 
 This is a useful paper for showing the relationship between the different pairs of control operators. It includes scheme macros to define them in terms of the others.
 
+***
+
+[(2007) Delimited continuations in operating systems - Oleg Kiselyov, Chung-chieh Shan](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2007)%20Delimited%20continuations%20in%20operating%20systems%20-%20Oleg%20Kiselyov%2C%20Chung-chieh%20Shan.pdf)
+
+Application. They implement a virtual filesystem with zipper based cursors done by multiprompt continuations.
+
+* http://okmij.org/ftp/continuations/zipper.html
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
