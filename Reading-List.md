@@ -130,6 +130,11 @@ Application. They implement a virtual filesystem with zipper based cursors done 
 
 This paper shows how to use the technique of logical relations to prove correct a partial evaluation like the one in [(1995) Continuation-Based Partial Evaluation - Julia Lawall, Olivier Danvy] that performs the let binding time improvement. They also extend the partial evaluator to handle shift/reset.
 
+***
+
+[(2009) Direct Implementation of Shift and Reset in the MinCaml Compiler - Moe Masuko, Kenichi Asai](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2009)%20Direct%20Implementation%20of%20Shift%20and%20Reset%20in%20the%20MinCaml%20Compiler%20-%20Moe%20Masuko%2C%20Kenichi%20Asai.pdf)
+
+Direct implementation of shift/reset in MinCaml. It's mentioned that Scheme48 and delimcc previously implemented it directly in terms of bytecode VMs, this is the first direct implementation in assembly. The paper basically goes over in detail the 3 important points: How the stack and heap are affected by reset, shift k and calling k. Benchmarking is performed and some key optimizations are identified
 
 # Authors
 
