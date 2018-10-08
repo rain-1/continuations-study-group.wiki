@@ -124,6 +124,13 @@ Application. They implement a virtual filesystem with zipper based cursors done 
 
 * http://okmij.org/ftp/continuations/zipper.html
 
+***
+
+[(2007) Logical Relations for Call-by-value Delimited Continuations - Kenichi Asai](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2007)%20Logical%20Relations%20for%20Call-by-value%20Delimited%20Continuations%20-%20Kenichi%20Asai.pdf)
+
+This paper shows how to use the technique of logical relations to prove correct a partial evaluation like the one in [(1995) Continuation-Based Partial Evaluation - Julia Lawall, Olivier Danvy] that performs the let binding time improvement. They also extend the partial evaluator to handle shift/reset.
+
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
