@@ -60,7 +60,7 @@ This paper shows a practical application of delimited continuations. It's about 
 
 [(2000) An Implementation of Transparent Migration on Standard Scheme - Eijiro Sumii](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2000)%20An%20Implementation%20of%20Transparent%20Migration%20on%20Standard%20Scheme%20-%20Eijiro%20Sumii.pdf)
 
-This is a clever hack. I'd be interested in other approaches to mobile code that use delimited continuations. Unfortunately I couldn't find the source on the [authors page](http://www.kb.ecei.tohoku.ac.jp/~sumii/pub/).
+This is a clever hack. I'd be interested in other approaches to mobile code that use delimited continuations. Unfortunately I couldn't find the source on the [authors page](http://www.kb.ecei.tohoku.ac.jp/~sumii/pub/). Eijiro is also the author of MinCaml!
 
 ***
 
