@@ -136,6 +136,12 @@ This paper shows how to use the technique of logical relations to prove correct 
 
 Direct implementation of shift/reset in MinCaml. It's mentioned that Scheme48 and delimcc previously implemented it directly in terms of bytecode VMs, this is the first direct implementation in assembly. The paper basically goes over in detail the 3 important points: How the stack and heap are affected by reset, shift k and calling k. Benchmarking is performed and some key optimizations are identified
 
+***
+
+[(2010) Functional derivation of a virtual machine for delimited continuations - Kenichi Asai, Arisa Kitani](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2010)%20Functional%20derivation%20of%20a%20virtual%20machine%20for%20delimited%20continuations%20-%20Kenichi%20Asai%2C%20Arisa%20Kitani.pdf)
+
+This is one of my favorite implementation papers. They show, with source code rather than mathematical formulations a step by step process of converting a basic evaluator for lambda calculus with shift/reset into a compiler + virtual machine to execute the language directly.
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
