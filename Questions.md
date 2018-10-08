@@ -6,4 +6,4 @@ abstract multiple prompt ones show up in: [(1995) A generalization of exceptions
 
 **Are continuations related in some way to the derivative of defunctionalized code?**
 
-Based on the fact you can do zippers in two ways: derivatives of yielding control. [Zipper: a derivative of a data structure or of its mapping](http://okmij.org/ftp/continuations/zipper.html)
+Arose from the fact you can do zippers in two ways: derivatives of yielding control. [Zipper: a derivative of a data structure or of its mapping](http://okmij.org/ftp/continuations/zipper.html)
