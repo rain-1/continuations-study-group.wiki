@@ -176,3 +176,10 @@ This paper presents a minimal lambda calculus theory for multi-prompt delimited 
 # Overviews
 
 Good overview of some of the early papers: https://pdfs.semanticscholar.org/ce2b/170225dbcd0e453817a8efa9c5bfddc6edc2.pdf
+
+# Further Study
+
+Some modern directions things are going in are::
+
+* Handling these control operators in a dependently typed setting
+* algebraic effect handlers which seem to be more powerful than monad transformer stacks
