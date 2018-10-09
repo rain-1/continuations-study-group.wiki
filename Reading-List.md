@@ -64,6 +64,12 @@ This is a clever hack. I'd be interested in other approaches to mobile code that
 
 ***
 
+[(2002) Final Shift for CallCC Direct Implementation of Shift and Reset - Martin Gasbichler, Michael Sperber](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2002)%20Final%20Shift%20for%20CallCC%20Direct%20Implementation%20of%20Shift%20and%20Reset%20-%20Martin%20Gasbichler%2C%20Michael%20Sperber.pdf)
+
+This may be the first direct implementation of shift/reset, it documents the implementation in the bytecode based system Scheme48.
+
+***
+
 [(2002) Online Partial Evaluation for Shift and Reset - Kenichi Asai](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2002)%20Online%20Partial%20Evaluation%20for%20Shift%20and%20Reset%20-%20Kenichi%20Asai.pdf)
 
 Unlike [Continuation-Based Partial Evaluation] this paper use any control operators in its implementation. But it does implement a partial evaluator for a lambda calculus with shift/reset. The paper includes SML source.
@@ -151,6 +157,12 @@ This is one of my favorite implementation papers. They show, with source code ra
 [(2011) Yield Mainstream Delimited Continuations - Roshan James, Amr Sabry](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2011)%20Yield%20Mainstream%20Delimited%20Continuations%20-%20Roshan%20James%2C%20Amr%20Sabry.pdf)
 
 This shows how to define shift/reset in terms and yield/run and vice versa.
+
+***
+
+[(2012) A Systematic Approach to Delimited Control with Multiple Prompts - Paul Downen, Zena M. Ariol](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2012)%20A%20Systematic%20Approach%20to%20Delimited%20Control%20with%20Multiple%20Prompts%20-%20Paul%20Downen%2C%20Zena%20M.%20Ariol.pdf)
+
+This paper presents a minimal lambda calculus theory for multi-prompt delimited continuations. The connection with dynamic binding is stressed.
 
 # Authors
 
