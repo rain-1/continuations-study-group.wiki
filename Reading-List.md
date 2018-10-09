@@ -179,7 +179,7 @@ Good overview of some of the early papers: https://pdfs.semanticscholar.org/ce2b
 
 # Further Study
 
-Some modern directions things are going in are::
+Some modern directions things are going in are:
 
 * Handling these control operators in a dependently typed setting
 * algebraic effect handlers which seem to be more powerful than monad transformer stacks
