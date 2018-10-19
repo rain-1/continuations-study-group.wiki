@@ -152,6 +152,9 @@ In the sequel they repeat the work for Caml Light which (unlike MinCaml) has dat
 
 This is one of my favorite implementation papers. They show, with source code rather than mathematical formulations a step by step process of converting a basic evaluator for lambda calculus with shift/reset into a compiler + virtual machine to execute the language directly.
 
+* [2010-asai-kitani-eval11.ml](https://github.com/rain-1/continuations-study-group/blob/master/scripts/2010-asai-kitani-eval11.ml)
+* [2010-asai-kitani-eval11-numbers.ml](https://github.com/rain-1/continuations-study-group/blob/master/scripts/2010-asai-kitani-eval11-numbers.ml)
+
 ***
 
 [(2011) Yield Mainstream Delimited Continuations - Roshan James, Amr Sabry](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2011)%20Yield%20Mainstream%20Delimited%20Continuations%20-%20Roshan%20James%2C%20Amr%20Sabry.pdf)
