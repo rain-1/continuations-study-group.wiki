@@ -132,6 +132,12 @@ Application. They implement a virtual filesystem with zipper based cursors done 
 
 ***
 
+[(2007) Polymorphic Delimited Continuations - Kenichi Asai, Yukiyoshi Kameyama](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2007)%20Polymorphic%20Delimited%20Continuations%20-%20Kenichi%20Asai%2C%20Yukiyoshi%20Kameyama.pdf)
+
+This is the first paper to formalize a polymorphic type system for shift/reset continuations that supports answer type modification. They demonstrate this using the type safe printf example.
+
+***
+
 [(2007) Logical Relations for Call-by-value Delimited Continuations - Kenichi Asai](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2007)%20Logical%20Relations%20for%20Call-by-value%20Delimited%20Continuations%20-%20Kenichi%20Asai.pdf)
 
 This paper shows how to use the technique of logical relations to prove correct a partial evaluation like the one in [(1995) Continuation-Based Partial Evaluation - Julia Lawall, Olivier Danvy] that performs the let binding time improvement. They also extend the partial evaluator to handle shift/reset.
