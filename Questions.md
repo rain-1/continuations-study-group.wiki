@@ -11,3 +11,7 @@ Arose from the fact you can do zippers in two ways: derivatives of yielding cont
 **Should prompts be lexically scoped or dynamically scoped?***
 
 There is a tight connection between dynamic scope and multiprompt continuations [Delimited Dynamic Binding] [A Systematic Approach to Delimited Control with Multiple Prompt]. Perhaps lexically scoping the prompts is unnatural?
+
+**How do we related multi-prompt delimited continuations to algebraic effect handlers**
+
+We know the link between monads and delimited continuations. And we have seen that effects are more general than monad transformers. What would the exact link between the two be?
