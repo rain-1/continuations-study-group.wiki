@@ -7,3 +7,7 @@ abstract multiple prompt ones show up in: [(1995) A generalization of exceptions
 **Are continuations related in some way to the derivative of defunctionalized code?**
 
 Arose from the fact you can do zippers in two ways: derivatives of yielding control. [Zipper: a derivative of a data structure or of its mapping](http://okmij.org/ftp/continuations/zipper.html)
+
+**Should prompts be lexically scoped or dynamically scoped?***
+
+There is a tight connection between dynamic scope and multiprompt continuations [Delimited Dynamic Binding] [A Systematic Approach to Delimited Control with Multiple Prompt]. Perhaps lexically scoping the prompts is unnatural?
