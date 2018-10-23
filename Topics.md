@@ -1,3 +1,33 @@
 # Dynamic Wind
 
+`dynamic-wind` is a feature in scheme that lets you run a 'finalizer' after a computation, even if that computation was aborted early by a continuation.
+
+[1] Explains problems with call/cc relating to dynamic-wind. [2] Shows how to implement dynamic wind using shift/reset.
+
+[3] shows how to implement dynamic-wind by replacing call/cc with a special version that cooperates with a list of winders.
+
+* [1] http://okmij.org/ftp/continuations/against-callcc.html#dynamic_wind
+* [2] http://okmij.org/ftp/continuations/implementations.html#dynamic-wind
+* [3] https://scheme.com/tspl4/control.html#./control:s56
+
 # Dynamic Binding
+
+The following definition is given in the Chez Scheme manual [1], defining fluid-let using dynamic-wind. Another shorter one is given in [2]:
+
+```
+(define-syntax fluid-let
+  (lambda (x)
+    (syntax-case x ()
+      [(_ () b1 b2 ...) #'(let () b1 b2 ...)]
+      [(_ ((x e) ...) b1 b2 ...)
+       (andmap identifier? #'(x ...))
+       (with-syntax ([(y ...) (generate-temporaries #'(x ...))])
+         #'(let ([y e] ...)
+             (let ([swap (lambda ()
+                           (let ([t x]) (set! x y) (set! y t))
+                           ...)])
+               (dynamic-wind swap (lambda () b1 b2 ...) swap))))])))
+```
+
+* [1] http://cisco.github.io/ChezScheme/csug9.5/binding.html#./binding:s19
+* [2] https://scheme.com/tspl4/control.html#./control:s56
