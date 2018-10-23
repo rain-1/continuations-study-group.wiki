@@ -58,6 +58,14 @@ This paper shows a practical application of delimited continuations. It's about 
 
 ***
 
+[(1997) A Syntactic Theory Of Dynamic Binding - Luc Moreau](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1997)%20A%20Syntactic%20Theory%20Of%20Dynamic%20Binding%20-%20Luc%20Moreau.pdf)
+
+My focus for this paper was that it showed how to implement exceptions using a dynamically scoped variable and shift/reset. The main purpose of the paper is to give a formal treatement for lambda calculus plus dynamic binding.
+
+* [1997-a-syntactic-theory-of-dynamic-binding.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1997-a-syntactic-theory-of-dynamic-binding.rkt)
+
+***
+
 [(2000) An Implementation of Transparent Migration on Standard Scheme - Eijiro Sumii](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2000)%20An%20Implementation%20of%20Transparent%20Migration%20on%20Standard%20Scheme%20-%20Eijiro%20Sumii.pdf)
 
 This is a clever hack. I'd be interested in other approaches to mobile code that use delimited continuations. Unfortunately I couldn't find the source on the [authors page](http://www.kb.ecei.tohoku.ac.jp/~sumii/pub/). Eijiro is also the author of MinCaml!
