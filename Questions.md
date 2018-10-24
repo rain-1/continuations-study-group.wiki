@@ -20,3 +20,9 @@ We know the link between monads and delimited continuations. And we have seen th
 
 * Supporting correct interaction between dynamically bound variables and control operators.
 * Correct interaction between any two language features implemented using control operators(?)
+
+The work on exceptions is pretty good motivation. All the methods without multiple prompts are awkward.
+
+**How would multiprompt approach of implementing exceptions relate to the multiprompt approach of implementing generators**
+
+We presume that all multiprompt definitions will interact "correctly". Test this out and see what happens in practice. Using e.g. [2012-systematic-approach-multi-prompts-exceptions.rkt]
