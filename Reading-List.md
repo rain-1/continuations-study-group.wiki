@@ -110,7 +110,7 @@ Derived equations:
 
 I think this is the second paper that addresses multiple first class prompts [(1995) A generalization of exceptions and control in ML-like languages] was the first. They create a monad with `newPrompt`, `pushPrompt`, `withSubCont`, `pushSubCont` operators. These operators can implement callcc, shift/reset (as well as shift-at/reset-at), control/prompt, abort and so on. The provide semantics using an abstract machine, CPS and monadically.
 
-Here is how to define the usual control operators from the ones in this paper, taken from [https://github.com/kayceesrk/effects-examples/blob/master/delimcc.ml](here):
+Here is how to define the usual control operators from the ones in this paper, taken from [here](https://github.com/kayceesrk/effects-examples/blob/master/delimcc.ml):
 
 ```
  let reset e = let p = new_prompt () in push_prompt p (fun () -> e p)
