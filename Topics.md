@@ -1,3 +1,17 @@
+# Monads
+
+It's possible to use any monad in direct style in scheme using monadic reflection.
+
+* [1994-representing-monads.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1994-representing-monads.rkt)
+
+# Exceptions
+
+Exceptions can be implemented using continuations in a few different ways. Monadic reflection is one option of course. We can also use dynamic-wind to push and pop from a stack of continuations. We can also use a dynamic binding for the current exception handler.
+
+* [matt-might-exceptions.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/matt-might-exceptions.rkt)
+* [matt-might-exceptions-dynamic.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/matt-might-exceptions-dynamic.rkt)
+* [1997-a-syntactic-theory-of-dynamic-binding.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1997-a-syntactic-theory-of-dynamic-binding.rkt)
+
 # Dynamic Wind
 
 `dynamic-wind` is a feature in scheme that lets you run a 'finalizer' after a computation, even if that computation was aborted early by a continuation.
