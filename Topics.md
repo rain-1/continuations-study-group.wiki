@@ -62,3 +62,10 @@ The following definition is given in the Chez Scheme manual [1], defining fluid-
 
 * [1] http://cisco.github.io/ChezScheme/csug9.5/binding.html#./binding:s19
 * [2] https://scheme.com/tspl4/control.html#./control:s56
+
+# Lightweight Concurrency and Fibers
+
+The [camlshift/delimcc](http://okmij.org/ftp/continuations/implementations.html#caml-shift) library contains a file lwc.ml implementing a work sharing green thread concurrency system. The guile scheme system uses delimited continuations to implement fibers.
+
+* https://github.com/wingo/fibers/wiki/Manual
+* http://wingolog.org/archives/2017/06/27/growing-fibers
