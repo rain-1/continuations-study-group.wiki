@@ -8,9 +8,12 @@ It's possible to use any monad in direct style in scheme using monadic reflectio
 
 Exceptions can be implemented using continuations in a few different ways. Monadic reflection is one option of course. We can also use dynamic-wind to push and pop from a stack of continuations. We can also use a dynamic binding for the current exception handler.
 
+Making sure that throwing exceptions works from inside an exception handler is a bit subtle. See [1] for explanation of why we need to use `prompt0`/`control0` rather than `shift`/`reset` for this.
+
 * [matt-might-exceptions.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/matt-might-exceptions.rkt)
 * [matt-might-exceptions-dynamic.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/matt-might-exceptions-dynamic.rkt)
 * [1997-a-syntactic-theory-of-dynamic-binding.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1997-a-syntactic-theory-of-dynamic-binding.rkt)
+* [1] https://stackoverflow.com/questions/52938872/how-to-define-exceptions-in-scheme-using-a-dynamic-variable-and-abortive-control/52958419#52958419
 
 # Dynamic Wind
 
