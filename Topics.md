@@ -4,6 +4,20 @@
 
 [1] Explains problems with call/cc relating to dynamic-wind. [2] Shows how to implement dynamic wind using shift/reset.
 
+```
+(define (dyn-wind-yield before-thunk thunk after-thunk)
+  (let loop ((th (lambda () (reset (thunk)))))
+    (before-thunk)
+    (let ((res (th)))
+      (after-thunk)
+      (try-yield res
+	(r r)				; return the result
+	(v k 
+	  (let ((reenter (yield v)))
+	    (loop (lambda () (k reenter)))))
+	))))
+```
+
 [3] shows how to implement dynamic-wind by replacing call/cc with a special version that cooperates with a list of winders.
 
 * [1] http://okmij.org/ftp/continuations/against-callcc.html#dynamic_wind
