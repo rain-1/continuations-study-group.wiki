@@ -15,3 +15,8 @@ There is a tight connection between dynamic scope and multiprompt continuations 
 **How do we related multi-prompt delimited continuations to algebraic effect handlers**
 
 We know the link between monads and delimited continuations. And we have seen that effects are more general than monad transformers. What would the exact link between the two be?
+
+**Motivation for multiple prompts: Why do we need multiple prompts?**
+
+* Supporting correct interaction between dynamically bound variables and control operators.
+* Correct interaction between any two language features implemented using control operators(?)
