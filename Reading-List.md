@@ -192,6 +192,8 @@ This shows how to define shift/reset in terms and yield/run and vice versa.
 
 This paper presents a minimal lambda calculus theory for multi-prompt delimited continuations. The connection with dynamic binding is stressed.
 
+Section 6 points out that nested (integer indexed) shift/reset from the CPS hierarchy is different to the usual type of multi-prompt delimited continuations (that we're interesed in).
+
 # Authors
 
 * [Matthias Felleisen](https://scholar.google.co.uk/scholar?q=matthias+felleisen)
