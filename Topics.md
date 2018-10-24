@@ -50,6 +50,8 @@ This is tested out here and works great [2012-systematic-approach-multi-prompts-
 
 [3] shows how to implement dynamic-wind by replacing call/cc with a special version that cooperates with a list of winders.
 
+While you *can* implement dynamic-wind in terms of yield, and it'll interact correctly with yield.. I don't think you can implement a generalized dynamic-wind in the multi-prompt setting. You can only implement a dynamic-wind "light version" for one specific prompt at a time. This justifies the racket approach [(2007) Adding delimited and composable control to a production programming environment - Matthew Flatt, Gang Yu, Robert Bruce Findler, Matthias Felleisen] of having dynamic-wind as a primitive is correct.
+
 * [1] http://okmij.org/ftp/continuations/against-callcc.html#dynamic_wind
 * [2] http://okmij.org/ftp/continuations/implementations.html#dynamic-wind
 * [3] https://scheme.com/tspl4/control.html#./control:s56
