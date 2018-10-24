@@ -110,6 +110,17 @@ Derived equations:
 
 I think this is the second paper that addresses multiple first class prompts [(1995) A generalization of exceptions and control in ML-like languages] was the first. They create a monad with `newPrompt`, `pushPrompt`, `withSubCont`, `pushSubCont` operators. These operators can implement callcc, shift/reset (as well as shift-at/reset-at), control/prompt, abort and so on. The provide semantics using an abstract machine, CPS and monadically.
 
+Here is how to define the usual control operators from the ones in this paper, taken from [https://github.com/kayceesrk/effects-examples/blob/master/delimcc.ml](here):
+
+```
+ let reset e = let p = new_prompt () in push_prompt p (fun () -> e p)
+ let shift p f = take_subcont p (fun sk -> push_prompt p (fun () -> f (fun c -> push_prompt p (fun () -> push_subcont sk c))))
+ let control p f = take_subcont p (fun sk -> push_prompt p (fun () -> f (fun c -> push_subcont sk c)))
+ let shift0 p f = take_subcont p (fun sk -> f (fun c -> push_prompt p (fun () -> push_subcont sk c)))
+ let control0 p f = take_subcont p (fun sk -> f (fun c -> push_subcont sk c))
+ let abort p e = take_subcont p (fun _ -> e)
+```
+
 ***
 
 [(2006) Delimited Dynamic Binding - Oleg Kiselyov, Chung-chieh Shan, Amr Sabry](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2006)%20Delimited%20Dynamic%20Binding%20-%20Oleg%20Kiselyov%2C%20Chung-chieh%20Shan%2C%20Amr%20Sabry.pdf)
