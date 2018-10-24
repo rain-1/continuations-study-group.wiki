@@ -10,6 +10,8 @@ Exceptions can be implemented using continuations in a few different ways. Monad
 
 Making sure that throwing exceptions works from inside an exception handler is a bit subtle. See [1] for explanation of why we need to use `prompt0`/`control0` rather than `shift`/`reset` for this.
 
+The paper [Exceptions, Continuations and Macro-expressiveness - James Laird] shows that you cannot macro express exceptions in terms of call/cc, because of the way call/cc can interfere. I think multiple-prompts are the key to get around this and correctly implement exceptions using continuations. Furthermore [Typed Exceptions and Continuations Cannot Macro-Express Each Other - Jon G. Riecke and Hayo Thielecke] proves that exceptions cannot implement continuations (because they are one-shot but continuations are multi-shot), and that call/cc continuations can't implement exceptions either. They mention that the reason for this is the difference between static and dynamic extent, and that the dynamic extent of delimiters may provide a way to do this.
+
 * [matt-might-exceptions.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/matt-might-exceptions.rkt)
 * [matt-might-exceptions-dynamic.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/matt-might-exceptions-dynamic.rkt)
 * [1997-a-syntactic-theory-of-dynamic-binding.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1997-a-syntactic-theory-of-dynamic-binding.rkt)
