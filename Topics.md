@@ -1,3 +1,48 @@
+# Delimited continuations in terms of call/cc
+
+This is a good bit of code that shows how shift and reset might be defined using call/cc: 
+
+```
+https://mumble.net/~campbell/scheme/shift-reset.scm
+
+;;; -*- Mode: Scheme -*-
+
+;;;; Shift & Reset
+;;;; Composable Continuation Operators in Terms of CWCC
+
+;;; This code is written by Taylor Campbell and placed in the Public
+;;; Domain.  All warranties are disclaimed.
+
+(define *meta-continuation*
+        (lambda (value)
+          (error "No top-level RESET" value)))
+
+(define-syntax reset
+  (syntax-rules ()
+    ((RESET body)
+     (LET ((MC *META-CONTINUATION*))
+       (CALL-WITH-CURRENT-CONTINUATION
+         (LAMBDA (K)
+           (SET! *META-CONTINUATION*
+                 (LAMBDA (VALUE)
+                   (SET! *META-CONTINUATION* MC)
+                   (K VALUE)))
+           (LET ((RESULT body))
+             ;** Do not beta-substitute!!
+             (*META-CONTINUATION* RESULT))))))))
+
+(define-syntax shift
+  (syntax-rules ()
+    ((SHIFT var body)
+     (CALL-WITH-CURRENT-CONTINUATION
+       (LAMBDA (K)
+         (LET ((RESULT (LET ((var (LAMBDA (VALUE)
+                                    (RESET (K VALUE)))))
+                         body)))
+           ;** Do not beta-substitute!!
+           (*META-CONTINUATION* RESULT)))))))
+```
+
 # Monads
 
 It's possible to use any monad in direct style in scheme using monadic reflection.
