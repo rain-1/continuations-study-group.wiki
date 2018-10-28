@@ -202,6 +202,7 @@ Section 6 points out that nested (integer indexed) shift/reset from the CPS hier
 * [Olivier Danvy](https://dblp.uni-trier.de/pers/hd/d/Danvy:Olivier)
 * [Marek Materzok](http://www.tilk.eu/shift0/)
 * [Kenichi Asai](http://www.is.ocha.ac.jp/~asai/papers/)
+* [R. Kent Dybvig](https://www.cs.indiana.edu/~dyb/pubs.html)
 
 # Overviews
 
