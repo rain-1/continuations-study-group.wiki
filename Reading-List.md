@@ -70,6 +70,12 @@ This paper shows a practical application of delimited continuations. It's about 
 
 ***
 
+[(1997) Threads yield continuations - Sanjeev Kumar, Carl Bruggeman, R Kent Dybvig](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1997)%20Threads%20yield%20continuations%20-%20Sanjeev%20Kumar%2C%20Carl%20Bruggeman%2C%20R%20Kent%20Dybvig.pdf)
+
+This paper uses the relationship between programs using one-shot continuations and tree structured concurrency to implement one-shot "subcontinuations" (delimited continuations) in terms of threading primitives.
+
+***
+
 [(1997) A Syntactic Theory Of Dynamic Binding - Luc Moreau](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1997)%20A%20Syntactic%20Theory%20Of%20Dynamic%20Binding%20-%20Luc%20Moreau.pdf)
 
 My focus for this paper was that it showed how to implement exceptions using a dynamically scoped variable and shift/reset. The main purpose of the paper is to give a formal treatement for lambda calculus plus dynamic binding.
