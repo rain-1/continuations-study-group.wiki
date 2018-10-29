@@ -32,6 +32,18 @@ The next paper goes a bit further with similar stuff.
 
 ***
 
+[(1990) Representing Control in the Presence of First-Class Continuations - Robert Hieb, R Kent Dybvig, Carl Bruggeman](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1990)%20Representing%20Control%20in%20the%20Presence%20of%20First-Class%20Continuations%20-%20Robert%20Hieb%2C%20R%20Kent%20Dybvig%2C%20Carl%20Bruggeman.pdf)
+
+[(1996) Representing Control in the Presence of One-Shit Continuations - Carl Bruggeman, Oscar Waddell, R Kent Dybvig](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1996)%20Representing%20Control%20in%20the%20Presence%20of%20One-Shit%20Continuations%20-%20Carl%20Bruggeman%2C%20Oscar%20Waddell%2C%20R%20Kent%20Dybvig.pdf)
+
+This paper relates stack overflow and underflow with handling continuation operations (which is also used by delimcc). It mentions the "heap model" for implementing continuations, using a linked list for the control stack but this method is a bit expensive (for example, stack frames are garbage collected instead of simply popped), so the remainder of the paper is how to improve on this. They get the best of both worlds using a linked list of stack segments.
+
+In their system, creating a continuation seals off the current stack segment and starts a new one. This is a constant time operation as opposed to copying the whole stack up to the current point. This 'linked list of stacks' approach seems to be more efficient than just a stack with stack copying for continuation operators, and more efficient than using the heap all the time so that continuation operations are free but reclaiming stack frames would be done by GC in that model.
+
+The second paper continues this work by identifying a common use of continuations that can be implemented more efficiently. The "one-shot" continuation: these are the cases where the continuation is invoked at most once. The main uses of multi-shot continuations are prolog like nondeterminism and generators. They benchmark the new call/1cc operator to measure how much more efficient it is.
+
+***
+
 [(1994) Representing Monads - Andrzej Filinski](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1994)%20Representing%20Monads%20-%20Andrzej%20Filinski.pdf)
 
 This shows how to turn direct style code in scheme into monadic code using delimited continuations.
