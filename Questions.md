@@ -26,3 +26,7 @@ The work on exceptions is pretty good motivation. All the methods without multip
 **How would multiprompt approach of implementing exceptions relate to the multiprompt approach of implementing generators**
 
 We presume that all multiprompt definitions will interact "correctly". Test this out and see what happens in practice. Using e.g. [2012-systematic-approach-multi-prompts-exceptions.rkt]
+
+**Which was the paper that uses twice CPS to give semantics to shift/reset?**
+
+?
