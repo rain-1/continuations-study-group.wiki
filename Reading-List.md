@@ -141,6 +141,12 @@ Here is how to define the usual control operators from the ones in this paper, t
 
 ***
 
+[(2004) Revisiting Coroutines - Ana Lucia de Moura, Roberto Ierusalimschy](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2004)%20Revisiting%20Coroutines%20-%20Ana%20Lucia%20de%20Moura%2C%20Roberto%20Ierusalimschy.pdf)
+
+Introduces the concept of "full asymmetric coroutines", shows it's equivalent to one shot (delimited) continuations. One of the major contributions of this paper was providing formal semantics for coroutines, the authors talked about how the lack of precise semantics has been an obstacle for study and use of coroutines. In section 2 they decide on and justify the following properties for the coroutine system: first class, stackful, asymmetric. It was shows how to implement call/1cc in terms of coroutines and pointed out that this is an efficient implementation, whereas it is not as efficient to implement coroutines in terms of one shot continuations. There is a colletion of very useful example applications in this paper too.
+
+***
+
 [(2006) Delimited Dynamic Binding - Oleg Kiselyov, Chung-chieh Shan, Amr Sabry](https://github.com/rain-1/continuations-study-group/blob/master/papers/(2006)%20Delimited%20Dynamic%20Binding%20-%20Oleg%20Kiselyov%2C%20Chung-chieh%20Shan%2C%20Amr%20Sabry.pdf)
 
 This is a great application of multiprompt delimited continuations. It shows how to implement dynamic variables, similar to rackets parametrize. Because prompts were used it interacts smoothly with other control operator based constructs.
