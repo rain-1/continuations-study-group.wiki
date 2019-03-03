@@ -19,4 +19,9 @@
 * Clinger, Will (1991). "Hygienic macros through explicit renaming".
 * Bawden, A; Rees, J (1988). "Syntactic closures". Lisp and Functional Programming.
 
-## 1995-
+## 1995-2000
+
+## 2000-
+
+* [Intuitive hygienic macros - rntz](http://www.rntz.net/post/intuitive-hygienic-macros.html)
+* [Binding as Sets of Scopes, Notes on a new model of macro expansion for Racket - Matthew Flatt](http://www.cs.utah.edu/plt/scope-sets/)
