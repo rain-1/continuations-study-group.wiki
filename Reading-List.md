@@ -16,7 +16,7 @@ This paper introduces the # (prompt) operator, giving the first treatment of del
 
 [(1990) Abstracting Control - Olivier Danvy, Andrzej Filinski](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1990)%20Abstracting%20Control%20-%20Olivier%20Danvy%2C%20Andrzej%20Filinski.pdf)
 
-This paper shows how to use shift/reset to implement a CPS transformer in direct style for lambda calculus plus shift/reset!
+It describes the semantics of lambda calculus with shift/reset using twice-CPS transformed code. This paper shows how to use shift/reset to implement a CPS transformer in direct style for lambda calculus plus shift/reset!
 
 * [1990-abstracting-control.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1990-abstracting-control.rkt)
 
