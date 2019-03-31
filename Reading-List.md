@@ -46,7 +46,7 @@ The second paper continues this work by identifying a common use of continuation
 
 [(1994) Representing Monads - Andrzej Filinski](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1994)%20Representing%20Monads%20-%20Andrzej%20Filinski.pdf)
 
-This shows how to turn direct style code in scheme into monadic code using delimited continuations. It also provides a CPS translation for (typed) lambda calculus + shift/reset into a monadic CPS language (essentially the same double CPS).
+This shows how to turn direct style code in scheme into monadic code using delimited continuations. It also provides a CPS translation for (typed) lambda calculus + shift/reset into a monadic CPS language (essentially double CPS).
 
 * [1994-representing-monads.rkt](https://github.com/rain-1/continuations-study-group/blob/master/scripts/1994-representing-monads.rkt)
 
