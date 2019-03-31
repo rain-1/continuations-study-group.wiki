@@ -29,4 +29,4 @@ We presume that all multiprompt definitions will interact "correctly". Test this
 
 **Which was the paper that uses twice CPS to give semantics to shift/reset?**
 
-?
+Abstracting Control - Olivier Danvyy, Andrzej Filinsk (1990)
