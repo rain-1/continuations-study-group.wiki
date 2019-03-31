@@ -30,3 +30,17 @@ We presume that all multiprompt definitions will interact "correctly". Test this
 **Which was the paper that uses twice CPS to give semantics to shift/reset?**
 
 Abstracting Control - Olivier Danvyy, Andrzej Filinsk (1990)
+
+**How do I implement delimited continuations?**
+
+My answer from reddit, not a perfect answer but provides some starting points:
+
+Delimited continuations have been described by performing CPS transformation twice in (1990) Abstracting Control - Olivier Danvy, Andrzej Filinski, but this wouldn't be a good or efficient way to actually implement them.
+
+The delimited continuation operators can be implemented using the call/cc primitive. For example http://okmij.org/ftp/Scheme/delim-control-n.scm  http://okmij.org/ftp/Scheme/delimcc.scm
+
+you can also implement them directly by coping segments of the control stack: (1990) Representing Control in the Presence of First-Class Continuations - Robert Hieb, R Kent Dybvig, Carl Bruggeman.pdf
+
+Or you can implement them with a virtual machine following (2010) Functional derivation of a virtual machine for delimited continuations - Kenichi Asai, Arisa Kitani
+
+Alternatively it is possible to build an interpreter with (multi-prompt) delimited continuations by using the monad from the paper (2005) A Monadic Framework for Delimited Continuations - Kent Dybvig, Simon Peyton Jones, Amr Sabry.
