@@ -39,7 +39,7 @@ Delimited continuations have been described by performing CPS transformation twi
 
 The delimited continuation operators can be implemented using the call/cc primitive. For example http://okmij.org/ftp/Scheme/delim-control-n.scm  http://okmij.org/ftp/Scheme/delimcc.scm
 
-you can also implement them directly by coping segments of the control stack: (1990) Representing Control in the Presence of First-Class Continuations - Robert Hieb, R Kent Dybvig, Carl Bruggeman.pdf
+you can also implement them directly by coping segments of the control stack: (1990) Representing Control in the Presence of First-Class Continuations - Robert Hieb, R Kent Dybvig, Carl Bruggeman and the Scheme48 paper (2002) Final Shift for CallCC Direct Implementation of Shift and Reset - Martin Gasbichler, Michael Sperber
 
 Or you can implement them with a virtual machine following (2010) Functional derivation of a virtual machine for delimited continuations - Kenichi Asai, Arisa Kitani
 
