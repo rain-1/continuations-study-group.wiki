@@ -44,3 +44,7 @@ you can also implement them directly by coping segments of the control stack: (1
 Or you can implement them with a virtual machine following (2010) Functional derivation of a virtual machine for delimited continuations - Kenichi Asai, Arisa Kitani
 
 Alternatively it is possible to build an interpreter with (multi-prompt) delimited continuations by using the monad from the paper (2005) A Monadic Framework for Delimited Continuations - Kent Dybvig, Simon Peyton Jones, Amr Sabry.
+
+**Can you implement multi-prompt delimited continuations using single-prompt delimited continuations?**
+
+I'm not sure. I think it may be possible with dynamic binding, and you can implement that with delimited continuations right?
