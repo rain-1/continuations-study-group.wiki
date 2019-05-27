@@ -34,7 +34,7 @@ The next paper goes a bit further with similar stuff.
 
 [(1990) Representing Control in the Presence of First-Class Continuations - Robert Hieb, R Kent Dybvig, Carl Bruggeman](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1990)%20Representing%20Control%20in%20the%20Presence%20of%20First-Class%20Continuations%20-%20Robert%20Hieb%2C%20R%20Kent%20Dybvig%2C%20Carl%20Bruggeman.pdf)
 
-[(1996) Representing Control in the Presence of One-Shit Continuations - Carl Bruggeman, Oscar Waddell, R Kent Dybvig](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1996)%20Representing%20Control%20in%20the%20Presence%20of%20One-Shit%20Continuations%20-%20Carl%20Bruggeman%2C%20Oscar%20Waddell%2C%20R%20Kent%20Dybvig.pdf)
+[(1996) Representing Control in the Presence of One-Shot Continuations - Carl Bruggeman, Oscar Waddell, R Kent Dybvig](https://github.com/rain-1/continuations-study-group/blob/master/papers/(1996)%20Representing%20Control%20in%20the%20Presence%20of%20One-Shot%20Continuations%20-%20Carl%20Bruggeman%2C%20Oscar%20Waddell%2C%20R%20Kent%20Dybvig.pdf)
 
 This paper relates stack overflow and underflow with handling continuation operations (which is also used by delimcc). It mentions the "heap model" for implementing continuations, using a linked list for the control stack but this method is a bit expensive (for example, stack frames are garbage collected instead of simply popped), so the remainder of the paper is how to improve on this. They get the best of both worlds using a linked list of stack segments.
 
