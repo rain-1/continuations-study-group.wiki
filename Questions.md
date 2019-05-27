@@ -48,3 +48,14 @@ Alternatively it is possible to build an interpreter with (multi-prompt) delimit
 **Can you implement multi-prompt delimited continuations using single-prompt delimited continuations?**
 
 I'm not sure. I think it may be possible with dynamic binding, and you can implement that with delimited continuations right?
+
+**Are delimited continuations and call/cc equivalent or is one more expressive than the other?**
+
+Delimited continuations are more expressive.
+
+The Filinski paper (Representing Monads) shows that you need a mutable cell to implement delimited continuations using call/cc. This was summarized in *Compositional Semantics for Composable Continuations - From Abortive to Delimited Control*:
+
+> In his seminal work, Filinski [15] showed a different notion of
+> completeness for delimited control in call-by-value functional languages: every computational effect that can be encoded as a monad
+> can be directly expressed by delimited control operators. This property does not hold for classical control — for example, neither
+> callcc nor C are able to express mutable references.
